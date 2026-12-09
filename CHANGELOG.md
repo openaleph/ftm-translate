@@ -1,3 +1,9 @@
+## v5.4.2-rc.0 (2026-12-09)
+
+### Feat
+
+- **ci**: switch to commitizen, release workflow, changelog
+
 ## v5.4.1 (2026-11-27)
 
 ### Fix
